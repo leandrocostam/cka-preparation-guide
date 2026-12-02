@@ -1,38 +1,93 @@
 
-# Kubernetes Lab Environment
+# Kubernetes Lab Setup
 
 ## Objective
-Build a local Kubernetes learning environment using Oracle VirtualBox and Ubuntu Server.
+Build a local Kubernetes learning environment using Ubuntu Server and Multipass.
 
 ## Host Machine
-- OS: Windows 11
-- CPU: AMD Ryzen 5 3500U
-- Cores: 4
-- Logical processors: 8
-- RAM: 8 GB
-- Virtualization: Enabled
-- VirtualBox: 7.2.0
-
-## Virtual Machine Configuration
 
 | Component | Configuration |
 |---|---|
+| OS | Windows 11 |
+| CPU | AMD Ryzen 5 3500U |
+| CPU Cores | 4 |
+| Logical Processors | 8 |
+| RAM | 8 GB |
+| Virtualization | Enabled |
+
+## Virtualization Environment
+
+| Component | Configuration |
+|---|---|
+| VM Manager | Multipass |
+| Multipass Version | 1.17.2 |
+| Virtualization Backend | HCS |
 | VM Name | k8s-lab |
-| OS | Ubuntu Server 24.04 LTS |
-| CPU | 2 |
-| RAM | 3 GB |
+| Operating System | Ubuntu Server 24.04.5 LTS |
+| vCPU | 2 |
+| Memory | 3 GB |
 | Disk | 35 GB |
-| Network | NAT |
+| Network | Multipass managed network |
+
+## VM Information
+
+- Initial VM IP: 10.97.0.47
+- VM Status: Running
+- Disk usage: 1.9 GiB / 33.8 GiB
+- Memory usage: Approximately 360 MiB
+
+Note: VM IP can change after restarting.
+
+## VM Management Commands
+
+### Create VM
+
+```powershell
+multipass launch 24.04 --name k8s-lab --cpus 2 --memory 3G --disk 35G
+```
+
+### List VMs
+
+```powershell
+multipass list
+```
+
+### View VM details
+
+```powershell
+multipass info k8s-lab
+```
+
+### Login to Ubuntu
+
+```powershell
+multipass shell k8s-lab
+```
+
+### Stop VM
+
+```powershell
+multipass stop k8s-lab
+```
+
+### Start VM
+
+```powershell
+multipass start k8s-lab
+```
 
 ## Setup Progress
 
-- [ ] Download Ubuntu Server ISO
-- [ ] Create VirtualBox VM
-- [ ] Install Ubuntu Server
-- [ ] Configure network
-- [ ] Verify SSH access
+- [x] Install Multipass
+- [x] Configure HCS backend
+- [x] Create Ubuntu VM
+- [x] Verify VM resources
+- [ ] Login to Ubuntu
 - [ ] Update Ubuntu packages
+- [ ] Verify network connectivity
+- [ ] Install Kubernetes prerequisites
+- [ ] Install Kubernetes using kubeadm
 
 ## Learning Notes
 
-Add installation steps, commands, errors and solutions here.
+Document commands, configurations, errors and troubleshooting steps here.
