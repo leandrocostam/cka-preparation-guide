@@ -67,3 +67,7 @@ Important Linux paths:
 ## Practical Notes
 
 Add command outputs, observations and troubleshooting examples here.
+
+## Next
+
+The longer notes are [linux-for-k8s.md](linux-for-k8s.md) and [extralearning.md](extralearning.md). After that, start the CKA domains in the [study workflow](../docs/study-workflow.md).

@@ -16,12 +16,15 @@ assignees: leandrocostam
 
 #### Section
 
-- [ ] Introduction
-- [ ] Exam
-- [ ] CKA Curriculum
-- [ ] CKA Preparation Courses
-- [ ] kubectl Ninja
-- [ ] CKA Tips
+- [ ] Study workflow
+- [ ] Cluster Architecture, Installation & Configuration
+- [ ] Workloads & Scheduling
+- [ ] Services & Networking
+- [ ] Storage
+- [ ] Troubleshooting
+- [ ] kubectl drills
+- [ ] Lab setup
+- [ ] Linux fundamentals
 - [ ] Other
 
 #### Describe

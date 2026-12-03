@@ -91,3 +91,7 @@ multipass start k8s-lab
 ## Learning Notes
 
 Document commands, configurations, errors and troubleshooting steps here.
+
+## Next
+
+When kubeadm is installed and `kubectl get nodes` shows the node Ready, continue with the [study workflow](../docs/study-workflow.md). Linux practice for this VM is in [linux-fund](../linux-fund/README.md).
